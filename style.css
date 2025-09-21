@@ -1,0 +1,48 @@
+*{
+    background-color: lavenderblush ;
+}
+h1 {
+    color: purple;
+    text-align: center;
+    border: 2px solid purple;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: lavender;
+    font-family: 'Arial', sans-serif;
+    box-shadow: 6px 6px 9px rgba(243, 8, 8, 0.1);
+}
+.heading{
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: blueviolet;
+}
+.align{
+    text-align: center;
+}
+.para{
+    font-family: 'Arial', sans-serif;
+    color: darkslateblue;
+    margin: 20px;
+}
+#p{
+    font-family: 'Arial', sans-serif;
+    color: rgb(160, 18, 165);
+    margin: 20px;
+    background-color: lavenderblush;
+}
+a:link {
+    color: blue;
+    text-decoration: none;
+}
+a:visited {
+    color: darkblue;
+    text-decoration: none;
+}
+a:hover {
+    color: darkviolet;
+    text-decoration: underline;
+}
+a:active {
+    color: red;
+    text-decoration: underline;
+}

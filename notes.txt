@@ -1,0 +1,17 @@
+There are three primary types of CSS for applying styles to HTML documents: 
+Inline CSS:
+Inline CSS is applied directly to individual HTML elements using the style attribute.
+It offers the highest specificity, meaning it overrides styles defined by internal or external CSS for that specific element.
+Internal (or Embedded) CSS:
+Internal CSS is defined within a <style> tag located in the <head> section of an HTML document. 
+These styles apply to all elements within that specific HTML document.
+External CSS:
+External CSS involves creating a separate .css file that contains all the style rules.
+This external stylesheet is then linked to the HTML document(s) using the <link> tag within the <head> section.
+
+Selectors and its types
+
+Type (Element) Selector: Selects all elements of a specific HTML tag name.
+ID Selector: Selects a single element with a unique id attribute. Uses the hash symbol (#).
+Class Selector: Selects all elements with a specific class attribute. Uses the period symbol (.).
+Universal Selector: Selects all elements on the page. Uses the asterisk symbol (*).
